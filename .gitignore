@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+server.js
+
+# Local & Netlify caches / artifacts
+.netlify/
+.vite/
+.aistudio/
+coverage/
+*.tsbuildinfo
+
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
